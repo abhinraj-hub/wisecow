@@ -31,7 +31,7 @@ jobs:
     steps:
     - uses: actions/checkout@v4
     - name: Deploy to minikube
-      shell: bash
+      shell: powershell
       run: |
         kubectl apply -f k8s/
         kubectl rollout restart deployment/wisecow
