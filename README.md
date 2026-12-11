@@ -58,3 +58,10 @@ Test: `curl -k https://wisecow.local` (add `127.0.0.1 wisecow.local` to the host
 The workflow is `.github/workflows/ci-cd.yaml`.
 - `build-push` runs on GitHub and pushes the image to `ghcr.io/abhinraj-hub/wisecow`.
 - `deploy` runs on a self-hosted runner (minikube on my laptop), so it only runs while my laptop is on.
+
+
+## Problem Statement 2
+- `scripts/system_health.py`: checks CPU, memory, disk and process count, and logs an alert when a limit is passed.
+- `scripts/app_health.py`: checks whether an app is up or down from its HTTP status code.
+
+Run: `python scripts/system_health.py` and `python scripts/app_health.py http://localhost:4499`
